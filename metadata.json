@@ -1,0 +1,6 @@
+{
+  "name": "Calorie & Diet Tracker",
+  "description": "Track daily meals, calories, and macros. Get personalized AI-powered diet plans for bulking, cutting, or maintaining your weight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
